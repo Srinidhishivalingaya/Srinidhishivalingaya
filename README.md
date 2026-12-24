@@ -1,56 +1,40 @@
-# Srinidhi Shivalingaya
+<div align="center">
 
-**Bioinformatics & Computational Biology | Clinical Data Management | M.Sc. Life Sciences**
+<img src="./banner.png" alt="Srinidhi Shivalingaya — Bioinformatics, Computational Biology & AI in Drug Discovery" width="100%" />
 
-🌐 **Portfolio:** [srinidhishivalingaya.github.io](https://srinidhishivalingaya.github.io)  
-📧 **Email:** [Srinidhishivalingaya@gmail.com](mailto:Srinidhishivalingaya@gmail.com)  
-📞 **Phone:** +91-7676178815  
-📍 **Location:** Karnataka, India
+<br/><br/>
 
----
+[![Portfolio](https://img.shields.io/badge/Portfolio-srinidhishivalingaya.github.io-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://srinidhishivalingaya.github.io)
+[![Email](https://img.shields.io/badge/Email-Srinidhishivalingaya%40gmail.com-1e293b?style=for-the-badge&logo=gmail&logoColor=38bdf8)](mailto:Srinidhishivalingaya@gmail.com)
+[![Phone](https://img.shields.io/badge/Phone-%2B91--7676178815-1e293b?style=for-the-badge&logo=whatsapp&logoColor=34d399)](tel:+917676178815)
+![Location](https://img.shields.io/badge/Karnataka%2C%20India-0f172a?style=for-the-badge&logo=googlemaps&logoColor=38bdf8)
 
-### Focus
-Building reproducible workflows across **structural bioinformatics**, **in silico drug discovery**, and **clinical data analytics** using Python, R, and SQL.
-
----
-
-### Research
-**Natural Product Inhibitors of SARS-CoV-2 E-Protein**  
-*Srinidhi S. (Co-First Author), Sushmita Singh, Shivashankar M., & Ganjiwale A. — Bangalore University*
-
-- **Sequence & Phylogenetics:** Analyzed SARS-CoV-2 E-protein (`NCBI: BCM16077.1`) using ClustalW and PhyML (BioNJ), confirming conserved `RLCXXC` cysteine motifs and 96% similarity to SARS-CoV.
-- **Homology Modeling & Validation:** Built a pentameric ion-channel model in SWISS-MODEL (`91.8%` identity to `PDB: 5X29`), refined with NOMAD-Ref and ModRefiner, and validated (`>90%` favorable Ramachandran regions) via PROCHECK, ERRAT, VERIFY, and PROVE.
-- **Virtual Screening & Docking:** Mapped binding cavities (CavityPlus, PoreWalker), screened 650+ natural compounds from NPASS and SuperNatural II, and docked candidates using PatchDock and SwissDock.
-- **Interaction Profiling:** Identified **Bergapten** (`PubChem: 2355`) and **Chebulagic Acid** targeting conserved `Phe26` pore residues via hydrophobic and π–π stacking interactions (PLIP, PyMOL).
+</div>
 
 ---
 
-### Demo Projects & Workflows
-*Actively building and adding open-source demos here:*
+### 🧬 Research & Engineering Focus
+Building reproducible computational pipelines at the intersection of **Structural Bioinformatics**, **AI-Driven Drug Discovery**, and **Clinical Data Analytics**.
 
-| Project | Stack | Status |
-| :--- | :--- | :--- |
-| **Virtual Screening & ADMET Filter** — Automated Lipinski Rule of 5 and descriptor filtering pipeline | Python, RDKit | In Progress |
-| **Clinical Trial QC & Discrepancy Checker** — Back-end validation scripts for mock eCRF datasets | SQL, Python | Planned |
-| **Sequence Alignment & Phylogeny Notebook** — Reproducible viral protein comparison workflow | R, Biopython | Planned |
+- **Computational Biology & CADD:** Homology modeling, binding-pocket characterization, virtual screening, molecular docking, and protein–ligand interaction profiling.
+- **AI & Quantitative Workflows:** Developing Python and R pipelines for cheminformatics filtering, QSAR/ADMET modeling, and automated biological data analysis.
+- **Clinical Data Engineering:** Applying real-world Oncology clinical trial data management experience to SQL/Python validation and QC tooling.
 
 ---
 
-### Experience
-**Clinical Data Management Associate — Accenture Solutions Pvt. Ltd.** *(Apr 2022 – Jan 2023)*
-- Handled clinical study start-up, conduct, follow-up, and close-out across Oncology and instrumental studies.
-- Worked with Medidata Rave, eTMF, JReview, CDW, TAO, and SQL Developer for eCRF generation, back-end SQL checks, discrepancy management, and lab vendor reconciliation.
+### ⚙️ Computational Biology & AI Workflow Architecture
 
----
+```mermaid
+flowchart LR
+    A[🧬 Target Sequence<br/>NCBI / BLAST / ClustalW] --> B[🧊 3D Structure & Refinement<br/>SWISS-MODEL • ModRefiner<br/>PROCHECK • ERRAT]
+    B --> C[🎯 Cavity & Pore Mapping<br/>CavityPlus • PoreWalker]
+    C --> D[🤖 AI & Virtual Screening<br/>RDKit • Lipinski • ML ADMET<br/>PatchDock • SwissDock]
+    D --> E[🔬 Interaction Profiling<br/>PLIP • PyMOL]
+    E --> F[📊 Translational & Clinical QC<br/>Python • R • SQL • Medidata Rave]
 
-### Tech Stack
-- **Bioinformatics & CADD:** SWISS-MODEL, PatchDock, SwissDock, PyMOL, PLIP, CavityPlus, PoreWalker, NOMAD-Ref, ModRefiner, PROCHECK, ERRAT, NCBI BLAST, ClustalW, PhyML
-- **Programming & Data:** Python, SQL (SQL Developer), R (RStudio), Git, HTML/CSS
-- **Clinical Systems:** Medidata Rave, eTMF, JReview, CDW, TAO
-- **Databases:** RCSB PDB, PubChem, NPASS, SuperNatural II
-
----
-
-### Education
-- **M.Sc. in Life Sciences** — Bangalore University *(2018 – 2021)*
-- **B.Sc. in Food Science and Nutrition** — University of Mysore *(2014 – 2017)*
+    style A fill:#0f172a,stroke:#38bdf8,stroke-width:1.5px,color:#f1f5f9
+    style B fill:#0f172a,stroke:#38bdf8,stroke-width:1.5px,color:#f1f5f9
+    style C fill:#0f172a,stroke:#6366f1,stroke-width:1.5px,color:#f1f5f9
+    style D fill:#1e1b4b,stroke:#818cf8,stroke-width:2px,color:#f1f5f9
+    style E fill:#0f172a,stroke:#34d399,stroke-width:1.5px,color:#f1f5f9
+    style F fill:#0f172a,stroke:#34d399,stroke-width:1.5px,color:#f1f5f9
